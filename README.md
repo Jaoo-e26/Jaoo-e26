@@ -1,17 +1,17 @@
-# Olá! Eu sou João Emanuel 👋
+# Hi! I'm João Emanuel 👋
 
-### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Front-End
+### Systems Analysis and Development Student | Front-End Developer
 
-Sou estudante do **3º período de Análise e Desenvolvimento de Sistemas na UNINASSAU**, em João Pessoa–PB. Tenho foco em desenvolvimento Front-End e venho construindo projetos para praticar interfaces responsivas, integração com APIs e aplicações web.
+I'm a **third-semester Systems Analysis and Development student at UNINASSAU**, based in João Pessoa, Brazil. I focus on Front-End development and build projects to practice responsive interfaces, API integration, and web applications.
 
-Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir com projetos reais, aprender com uma equipe e evoluir tecnicamente.
+I'm currently looking for a **Front-End internship opportunity** where I can contribute to real-world projects, learn from a team, and grow my technical skills.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Ver%20projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaoo-e26?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaoo-e26?tab=repositories)
 
 ---
 
-## 🧰 Tecnologias e ferramentas
+## 🧰 Technologies & Tools
 
 **Front-End**
 
@@ -22,7 +22,7 @@ Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Integrações, dados e ferramentas**
+**Integrations, Data & Tools**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=222)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -33,66 +33,66 @@ Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir 
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-### 1. Sistema de Locação de Veículos
-Aplicação web desenvolvida como projeto acadêmico, com frontend e API para gerenciamento de usuários, veículos e locações.
+### 1. Vehicle Rental Management System
+A web application developed as an academic project, featuring a frontend and an API for managing users, vehicles, and rentals.
 
-- Cadastro e login de usuários com autenticação JWT.
-- Cadastro, consulta e filtro de veículos por disponibilidade.
-- Registro de locações e devoluções, com cálculo automático do valor.
-- API organizada em rotas, controllers e middlewares; persistência com MySQL e Prisma.
+- User registration and login with JWT authentication.
+- Vehicle registration, browsing, and availability filtering.
+- Rental and return management, including automatic price calculation.
+- API structured with routes, controllers, and middleware; data persistence with MySQL and Prisma.
 
-**Tecnologias:** React, TypeScript, Vite, React Router, Axios, Node.js, Express, Prisma, MySQL e JWT.
+**Technologies:** React, TypeScript, Vite, React Router, Axios, Node.js, Express, Prisma, MySQL, and JWT.
 
-[![Repositório](https://img.shields.io/badge/GitHub-Ver%20c%C3%B3digo-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/Locadora)
+[![Repository](https://img.shields.io/badge/GitHub-View%20code-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/Locadora)
 
-### 2. Analisador de Currículos com IA
-Aplicação web que recebe currículos em PDF ou texto e utiliza a API Gemini para gerar sugestões de melhoria e comparar o perfil com uma vaga.
+### 2. AI-Powered Resume Analyzer
+A web application that accepts resumes in PDF or text format and uses the Gemini API to provide improvement suggestions and compare a candidate's profile with a job description.
 
-- Extração de texto de arquivos PDF diretamente no navegador.
-- Comparação opcional com a descrição de uma vaga.
-- Análise de pontos fortes, lacunas e palavras-chave para ATS.
-- Respostas estruturadas e exibidas com renderização de Markdown.
+- Extracts text from PDF files directly in the browser.
+- Optional comparison with a job description.
+- Identifies strengths, gaps, and ATS keywords.
+- Displays structured results with Markdown rendering.
 
-**Tecnologias:** React, Vite, JavaScript, API Gemini, pdf.js e react-markdown.
+**Technologies:** React, Vite, JavaScript, Gemini API, pdf.js, and react-markdown.
 
-[![Repositório](https://img.shields.io/badge/GitHub-Ver%20c%C3%B3digo-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/CV-Analiser)
-[![Demonstração](https://img.shields.io/badge/Live%20Demo-Acessar-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://cvanalyzer-gray.vercel.app/)
+[![Repository](https://img.shields.io/badge/GitHub-View%20code-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/CV-Analiser)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://cvanalyzer-gray.vercel.app/)
 
-### 3. Portfólio pessoal
-Site responsivo para apresentar meus projetos e competências, com painel administrativo para gerenciar o conteúdo.
+### 3. Personal Portfolio
+A responsive website showcasing my projects and skills, with an admin dashboard for managing its content.
 
-- Layout responsivo, com navegação adaptada para dispositivos móveis.
-- Filtro de projetos por tecnologia e competências geradas a partir dos projetos cadastrados.
-- Painel administrativo com autenticação.
-- Persistência dos projetos no Firebase Cloud Firestore.
+- Responsive layout with navigation adapted for mobile devices.
+- Project filtering by technology and skills generated from registered projects.
+- Admin dashboard with authentication.
+- Project data stored in Firebase Cloud Firestore.
 
-**Tecnologias:** HTML, CSS, JavaScript, Tailwind CSS, Firebase Authentication e Cloud Firestore.
+**Technologies:** HTML, CSS, JavaScript, Tailwind CSS, Firebase Authentication, and Cloud Firestore.
 
-[![Portfólio online](https://img.shields.io/badge/Acessar%20portf%C3%B3lio-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaoo-e26&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub de João Emanuel" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaoo-e26&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas por João Emanuel" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jaoo-e26&theme=transparent&hide_border=true" alt="Sequência de contribuições no GitHub" />
-</p>
+[![Live Portfolio](https://img.shields.io/badge/Visit%20Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
 
 ---
 
-## 📫 Contato
+## 📊 GitHub Statistics
 
-- **E-mail:** j.emanuel0929@gmail.com
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaoo-e26&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="João Emanuel's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaoo-e26&layout=compact&theme=transparent&hide_border=true" alt="Most used languages by João Emanuel" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jaoo-e26&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 📫 Contact
+
+- **Email:** j.emanuel0929@gmail.com
 - **GitHub:** [@Jaoo-e26](https://github.com/Jaoo-e26)
-- **Portfólio:** [my-portifolio-page-sage.vercel.app](https://my-portifolio-page-sage.vercel.app)
+- **Portfolio:** [my-portifolio-page-sage.vercel.app](https://my-portifolio-page-sage.vercel.app)
 
 ---
 
-*Obrigado por visitar meu perfil!*
+*Thanks for visiting my profile!*
