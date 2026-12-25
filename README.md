@@ -2,19 +2,19 @@
 
 ### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Front-End
 
-Sou estudante do **3º período de Análise e Desenvolvimento de Sistemas na UNINASSAU**, em João Pessoa–PB. Tenho foco em desenvolvimento Front-End e venho construindo projetos próprios para praticar a criação de interfaces responsivas, integração com APIs e aplicações web.
+Sou estudante do **3º período de Análise e Desenvolvimento de Sistemas na UNINASSAU**, em João Pessoa–PB. Tenho foco em desenvolvimento Front-End e venho construindo projetos para praticar interfaces responsivas, integração com APIs e aplicações web.
 
-Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir com projetos reais, aprender com uma equipe de desenvolvimento e evoluir tecnicamente.
+Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir com projetos reais, aprender com uma equipe e evoluir tecnicamente.
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
+[![GitHub](https://img.shields.io/badge/GitHub-Ver%20projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaoo-e26?tab=repositories)
 
 ---
 
 ## 🧰 Tecnologias e ferramentas
 
 **Front-End**
-  
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
@@ -26,6 +26,7 @@ Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir 
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=222)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -34,27 +35,42 @@ Atualmente, busco uma **oportunidade de estágio em Front-End** para contribuir 
 
 ## 🚀 Projetos em destaque
 
-### Analisador de Currículos com IA
+### 1. Sistema de Locação de Veículos
+Aplicação web desenvolvida como projeto acadêmico, com frontend e API para gerenciamento de usuários, veículos e locações.
+
+- Cadastro e login de usuários com autenticação JWT.
+- Cadastro, consulta e filtro de veículos por disponibilidade.
+- Registro de locações e devoluções, com cálculo automático do valor.
+- API organizada em rotas, controllers e middlewares; persistência com MySQL e Prisma.
+
+**Tecnologias:** React, TypeScript, Vite, React Router, Axios, Node.js, Express, Prisma, MySQL e JWT.
+
+[![Repositório](https://img.shields.io/badge/GitHub-Ver%20c%C3%B3digo-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/Locadora)
+
+### 2. Analisador de Currículos com IA
 Aplicação web que recebe currículos em PDF ou texto e utiliza a API Gemini para gerar sugestões de melhoria e comparar o perfil com uma vaga.
 
-- Upload e processamento de arquivos.
-- Integração com API e requisições assíncronas.
-- Exibição das respostas com renderização de Markdown.
+- Extração de texto de arquivos PDF diretamente no navegador.
+- Comparação opcional com a descrição de uma vaga.
+- Análise de pontos fortes, lacunas e palavras-chave para ATS.
+- Respostas estruturadas e exibidas com renderização de Markdown.
 
-**Tecnologias:** React, Node.js, API Gemini e Vercel.
+**Tecnologias:** React, Vite, JavaScript, API Gemini, pdf.js e react-markdown.
 
 [![Repositório](https://img.shields.io/badge/GitHub-Ver%20c%C3%B3digo-181717?style=flat-square&logo=github)](https://github.com/Jaoo-e26/CV-Analiser)
+[![Demonstração](https://img.shields.io/badge/Live%20Demo-Acessar-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://cvanalyzer-gray.vercel.app/)
 
-### Portfólio pessoal
-Site responsivo criado para apresentar meus projetos e competências, com painel administrativo para cadastrar e editar projetos.
+### 3. Portfólio pessoal
+Site responsivo para apresentar meus projetos e competências, com painel administrativo para gerenciar o conteúdo.
 
-- Layout adaptado para dispositivos móveis.
-- Persistência de dados com Firebase Cloud Firestore.
-- Autenticação com Firebase Authentication.
+- Layout responsivo, com navegação adaptada para dispositivos móveis.
+- Filtro de projetos por tecnologia e competências geradas a partir dos projetos cadastrados.
+- Painel administrativo com autenticação.
+- Persistência dos projetos no Firebase Cloud Firestore.
 
-**Tecnologias:** HTML, CSS, JavaScript, Tailwind CSS e Firebase.
+**Tecnologias:** HTML, CSS, JavaScript, Tailwind CSS, Firebase Authentication e Cloud Firestore.
 
-[![Portfólio online](https://img.shields.io/badge/Projeto-Acessar%20site-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
+[![Portfólio online](https://img.shields.io/badge/Acessar%20portf%C3%B3lio-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://my-portifolio-page-sage.vercel.app)
 
 ---
 
